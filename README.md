@@ -1,2 +1,0 @@
-# mine
-pagina d servers
