@@ -1,0 +1,1612 @@
+[
+  {
+    "id": "universocraft",
+    "name": "UniversoCraft",
+    "ip": "mc.universocraft.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Minijuegos",
+      "PvP",
+      "Survival",
+      "SkyBlock",
+      "Creativo",
+      "BedWars"
+    ],
+    "desc": "Gran network hispana con muchas modalidades competitivas y de supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "hypixel",
+    "name": "Hypixel",
+    "ip": "mc.hypixel.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.9, 1.21.x+",
+    "modes": [
+      "Minijuegos",
+      "BedWars",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Una de las mayores networks de Minecraft, centrada en minijuegos y SkyBlock.",
+    "likes": 0
+  },
+  {
+    "id": "cubecraft",
+    "name": "CubeCraft",
+    "ip": "play.cubecraft.net",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "Java 1.21.x+, Bedrock 1.21.120+",
+    "modes": [
+      "Minijuegos",
+      "BedWars",
+      "PvP"
+    ],
+    "desc": "Network multiplataforma especializada en minijuegos.",
+    "likes": 0
+  },
+  {
+    "id": "hivemc",
+    "name": "HiveMC",
+    "ip": "play.hivemc.com",
+    "editions": [
+      "Bedrock"
+    ],
+    "version": "1.21.130 / 26.x",
+    "modes": [
+      "Minijuegos",
+      "PvP"
+    ],
+    "desc": "Network exclusiva de Bedrock con numerosos minijuegos competitivos.",
+    "likes": 0
+  },
+  {
+    "id": "librecraft",
+    "name": "Librecraft",
+    "ip": "librecraft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x+",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Factions",
+      "Creativo",
+      "BedWars",
+      "PvP"
+    ],
+    "desc": "Network hispana con muchas modalidades y compatibilidad amplia.",
+    "likes": 0
+  },
+  {
+    "id": "supercraft",
+    "name": "SuperCraft",
+    "ip": "mc.supercraft.es",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "26.1.2 / Bedrock actual",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Anarquía",
+      "PvP",
+      "Creativo"
+    ],
+    "desc": "Network hispana con 12 modos, incluyendo Survival OP, SkyBlock y Anárquico.",
+    "likes": 0
+  },
+  {
+    "id": "minelatino",
+    "name": "Minelatino",
+    "ip": "play.minelatino.com",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "1.8.9 - 26.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP",
+      "Minijuegos"
+    ],
+    "desc": "Network hispana con más de 15 modalidades y soporte Java/Bedrock.",
+    "likes": 0
+  },
+  {
+    "id": "pikanetwork",
+    "name": "PikaNetwork",
+    "ip": "play.pika-network.net",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "BedWars",
+      "SkyBlock",
+      "Survival",
+      "Prison",
+      "Factions",
+      "KitPvP"
+    ],
+    "desc": "Network popular con una gran variedad de modalidades.",
+    "likes": 0
+  },
+  {
+    "id": "brawl",
+    "name": "Brawl",
+    "ip": "brawl.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Minijuegos",
+      "PvP"
+    ],
+    "desc": "Network centrada históricamente en minijuegos y modos competitivos.",
+    "likes": 0
+  },
+  {
+    "id": "prisma-mc",
+    "name": "Prisma MC",
+    "ip": "prismamc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network hispana orientada a supervivencia y modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "virtualhit",
+    "name": "VirtualHit",
+    "ip": "mc.virtualhit.es",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "PvP",
+      "Survival"
+    ],
+    "desc": "Servidor hispano con orientación a PvP y supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "ultranetwork",
+    "name": "UltraNetwork",
+    "ip": "mc.ultranetwork.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.16.x",
+    "modes": [
+      "Survival",
+      "Economía"
+    ],
+    "desc": "Servidor de supervivencia con economía y contenido vanilla/modificado.",
+    "likes": 0
+  },
+  {
+    "id": "among-us-performium",
+    "name": "Among Us Performium",
+    "ip": "mc.performium.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Minijuegos",
+      "Survival"
+    ],
+    "desc": "Servidor asociado a la comunidad Performium, con contenido variado.",
+    "likes": 0
+  },
+  {
+    "id": "zero-minr",
+    "name": "Zero.Minr",
+    "ip": "zero.minr.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Creativo",
+      "Minijuegos"
+    ],
+    "desc": "Servidor centrado en mapas, construcción y proyectos comunitarios.",
+    "likes": 0
+  },
+  {
+    "id": "minemalia",
+    "name": "MineMalia",
+    "ip": "mc.minemalia.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Prison",
+      "Factions"
+    ],
+    "desc": "Network con modalidades clásicas y sistemas de progresión.",
+    "likes": 0
+  },
+  {
+    "id": "complex-gaming",
+    "name": "Complex Gaming",
+    "ip": "hub.mc-complex.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.7.x - 1.21.x",
+    "modes": [
+      "Pixelmon",
+      "Survival",
+      "SkyBlock",
+      "Factions",
+      "Prison"
+    ],
+    "desc": "Network conocida especialmente por Pixelmon y modos de supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "lifesteal-smp",
+    "name": "LifeSteal SMP",
+    "ip": "sm.lifestealsmp.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.19.x - 1.21.x",
+    "modes": [
+      "SMP",
+      "LifeSteal",
+      "Survival"
+    ],
+    "desc": "SMP basado en el sistema de corazones: matar jugadores permite obtener sus corazones.",
+    "likes": 0
+  },
+  {
+    "id": "hylexmc",
+    "name": "HylexMC",
+    "ip": "mr.hylexmc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network hispana con modalidades de supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "purple-prison",
+    "name": "Purple Prison",
+    "ip": "purpleprison.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Prison",
+      "Economía",
+      "PvP"
+    ],
+    "desc": "Servidor Prison clásico con economía, minas, rangos y PvP.",
+    "likes": 0
+  },
+  {
+    "id": "opblocks-network",
+    "name": "OPBlocks Network",
+    "ip": "play.opblocks.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Prison",
+      "SkyBlock",
+      "Survival"
+    ],
+    "desc": "Network centrada en Prison y SkyBlock con progresión y economía.",
+    "likes": 0
+  },
+  {
+    "id": "insanitycraft",
+    "name": "InsanityCraft",
+    "ip": "play.insanitycraft.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Factions"
+    ],
+    "desc": "Network veterana con supervivencia, SkyBlock y sistemas de clanes.",
+    "likes": 0
+  },
+  {
+    "id": "kingscraft",
+    "name": "Kingscraft",
+    "ip": "play.kings-craft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock"
+    ],
+    "desc": "Network de supervivencia y modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "krypticmc",
+    "name": "KrypticMC",
+    "ip": "play.krypticmc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades de supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "death-row",
+    "name": "Death Row",
+    "ip": "play.deathrowmc.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Prison",
+      "PvP",
+      "Economía"
+    ],
+    "desc": "Servidor basado principalmente en progresión tipo prisión.",
+    "likes": 0
+  },
+  {
+    "id": "volatik-network",
+    "name": "Volatik Network",
+    "ip": "volatik.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades clásicas de supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "manacube",
+    "name": "ManaCube",
+    "ip": "play.manacube.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "SkyBlock",
+      "Survival",
+      "Prison",
+      "Parkour"
+    ],
+    "desc": "Network con SkyBlock, Prison, Survival y modos especiales.",
+    "likes": 0
+  },
+  {
+    "id": "earthmc",
+    "name": "EarthMC",
+    "ip": "play.earthmc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.20.x - 1.21.x",
+    "modes": [
+      "SMP",
+      "Economía",
+      "Survival"
+    ],
+    "desc": "SMP geopolítico donde los jugadores crean países, ciudades y economías.",
+    "likes": 0
+  },
+  {
+    "id": "blossomcraft",
+    "name": "BlossomCraft",
+    "ip": "play.blossomcraft.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "Economía",
+      "SMP"
+    ],
+    "desc": "Survival comunitario con economía y sistemas de protección.",
+    "likes": 0
+  },
+  {
+    "id": "voxcraft",
+    "name": "VoxCraft",
+    "ip": "mc.voxcraft.us",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock"
+    ],
+    "desc": "Network orientada a supervivencia y SkyBlock.",
+    "likes": 0
+  },
+  {
+    "id": "minelandia",
+    "name": "Minelandia",
+    "ip": "minelandia.es",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival"
+    ],
+    "desc": "Survival hispano con economía, protección de construcciones y comunidad pequeña.",
+    "likes": 0
+  },
+  {
+    "id": "deathzone",
+    "name": "Deathzone",
+    "ip": "mc.deathzone.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "PvP",
+      "Survival"
+    ],
+    "desc": "Servidor orientado principalmente al PvP y supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "magma-mc",
+    "name": "Magma MC",
+    "ip": "magmamc.us",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock"
+    ],
+    "desc": "Network con modalidades clásicas de supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "diviniticraft",
+    "name": "Diviniticraft",
+    "ip": "diviniticraft.xyz",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Servidor de supervivencia y modalidades competitivas.",
+    "likes": 0
+  },
+  {
+    "id": "infernal-mc",
+    "name": "Infernal MC",
+    "ip": "infernalmc.us",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con supervivencia y modalidades de combate.",
+    "likes": 0
+  },
+  {
+    "id": "oyemc",
+    "name": "OyeMC",
+    "ip": "oyemc.playwithbao.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "PvP"
+    ],
+    "desc": "Servidor orientado a supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "acropolis-network",
+    "name": "Acrópolis Network",
+    "ip": "mc.acropolis.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network hispana con modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "yummymc",
+    "name": "YummyMC",
+    "ip": "play.yummymc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network de supervivencia y modalidades competitivas.",
+    "likes": 0
+  },
+  {
+    "id": "bagelsmp",
+    "name": "BagelSMP",
+    "ip": "play.bagelsmp.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "SMP",
+      "Survival"
+    ],
+    "desc": "Servidor de supervivencia tipo SMP.",
+    "likes": 0
+  },
+  {
+    "id": "cyan-plex",
+    "name": "Cyan Plex",
+    "ip": "play.cyanplex.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modos clásicos.",
+    "likes": 0
+  },
+  {
+    "id": "bobersmp",
+    "name": "BoberSMP",
+    "ip": "mc.bobersmp.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "SMP",
+      "Survival"
+    ],
+    "desc": "SMP orientado a supervivencia comunitaria.",
+    "likes": 0
+  },
+  {
+    "id": "wynncraft",
+    "name": "Wynncraft",
+    "ip": "play.wynncraft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.20.x - 1.21.x",
+    "modes": [
+      "MMORPG",
+      "Survival",
+      "PvP"
+    ],
+    "desc": "MMORPG completo dentro de Minecraft con quests, clases, comercio y mundo propio.",
+    "likes": 0
+  },
+  {
+    "id": "westeroscraft",
+    "name": "WesterosCraft",
+    "ip": "mc.westeroscraft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x",
+    "modes": [
+      "Creativo",
+      "Construcción"
+    ],
+    "desc": "Proyecto de construcción que recrea el mundo de Game of Thrones.",
+    "likes": 0
+  },
+  {
+    "id": "minecraft-middle-earth",
+    "name": "Minecraft Middle Earth",
+    "ip": "build.mcmiddleearth.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x",
+    "modes": [
+      "Creativo",
+      "Construcción"
+    ],
+    "desc": "Comunidad dedicada a recrear la Tierra Media de Tolkien.",
+    "likes": 0
+  },
+  {
+    "id": "piratecraft",
+    "name": "PirateCraft",
+    "ip": "mc.piratemc.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "Factions",
+      "PvP",
+      "Economía"
+    ],
+    "desc": "Survival pirata con barcos, guerras, comercio y combate entre jugadores.",
+    "likes": 0
+  },
+  {
+    "id": "pixelmoncraft",
+    "name": "PixelmonCraft",
+    "ip": "server.pixelmoncraft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.2",
+    "modes": [
+      "Survival",
+      "Pixelmon"
+    ],
+    "desc": "Survival basado en Pixelmon con Pokémon, gimnasios y exploración.",
+    "likes": 0
+  },
+  {
+    "id": "minescape",
+    "name": "Minescape",
+    "ip": "minescape.me",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.18.2",
+    "modes": [
+      "SMP",
+      "RPG",
+      "PvE",
+      "PvP"
+    ],
+    "desc": "MMORPG inspirado en Old School RuneScape con skills, quests y un mundo personalizado.",
+    "likes": 0
+  },
+  {
+    "id": "the-mining-dead",
+    "name": "The Mining Dead",
+    "ip": "mc.havocmc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x",
+    "modes": [
+      "Survival",
+      "PvE",
+      "PvP"
+    ],
+    "desc": "Servidor basado en supervivencia zombie inspirado en The Walking Dead.",
+    "likes": 0
+  },
+  {
+    "id": "grand-theft-minecart",
+    "name": "Grand Theft Minecart",
+    "ip": "mc.gtm.network",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x - 1.21.x",
+    "modes": [
+      "Minijuegos",
+      "PvP",
+      "Economía"
+    ],
+    "desc": "Servidor inspirado en GTA con armas, vehículos, economía y PvP.",
+    "likes": 0
+  },
+  {
+    "id": "rolemine",
+    "name": "Rolemine",
+    "ip": "mc.srolemine.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Roleplay",
+      "Survival",
+      "Economía"
+    ],
+    "desc": "Servidor orientado al roleplay y supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "2b2t",
+    "name": "2b2t",
+    "ip": "2b2t.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.21.x",
+    "modes": [
+      "Anarquía",
+      "Survival",
+      "PvP"
+    ],
+    "desc": "Uno de los servidores anárquicos más antiguos; prácticamente no existen reglas sobre el mundo.",
+    "likes": 0
+  },
+  {
+    "id": "minewind",
+    "name": "Minewind",
+    "ip": "server.minewind.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x - 1.21.x",
+    "modes": [
+      "Anarquía",
+      "Survival",
+      "PvP"
+    ],
+    "desc": "Survival anárquico con PvP y pocas restricciones.",
+    "likes": 0
+  },
+  {
+    "id": "jartexnetwork",
+    "name": "JartexNetwork",
+    "ip": "play.jartexnetwork.com",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "BedWars",
+      "SkyBlock",
+      "Survival",
+      "Prison",
+      "Factions",
+      "PvP"
+    ],
+    "desc": "Network grande con BedWars, SkyBlock y varios modos de progresión. Tiene compatibilidad con Bedrock.",
+    "likes": 0
+  },
+  {
+    "id": "donutsmp",
+    "name": "DonutSMP",
+    "ip": "donutsmp.net",
+    "editions": [
+      "Java",
+      "Bedrock"
+    ],
+    "version": "1.21.x",
+    "modes": [
+      "SMP",
+      "Survival",
+      "Economía",
+      "PvP"
+    ],
+    "desc": "SMP muy centrado en economía, PvP, comercio y progresión.",
+    "likes": 0
+  },
+  {
+    "id": "advancius-network",
+    "name": "Advancius Network",
+    "ip": "mc.advancius.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "SkyBlock",
+      "Survival",
+      "Prison",
+      "Minijuegos"
+    ],
+    "desc": "Network con múltiples modalidades y sistemas de progresión.",
+    "likes": 0
+  },
+  {
+    "id": "lemoncloud",
+    "name": "LemonCloud",
+    "ip": "play.lemoncloud.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Factions",
+      "Prison"
+    ],
+    "desc": "Network clásica con economía y múltiples modalidades.",
+    "likes": 0
+  },
+  {
+    "id": "herobrine-org",
+    "name": "Herobrine.org",
+    "ip": "herobrine.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "BedWars",
+      "Prison"
+    ],
+    "desc": "Network con varias modalidades populares.",
+    "likes": 0
+  },
+  {
+    "id": "applecraft",
+    "name": "Applecraft",
+    "ip": "play.applecraft.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Prison"
+    ],
+    "desc": "Network de supervivencia con economía y progresión.",
+    "likes": 0
+  },
+  {
+    "id": "origin-realms",
+    "name": "Origin Realms",
+    "ip": "play.originrealms.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.20.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "RPG",
+      "Economía"
+    ],
+    "desc": "Survival altamente personalizado con contenido propio, quests y economía.",
+    "likes": 0
+  },
+  {
+    "id": "minesuperior",
+    "name": "MineSuperior",
+    "ip": "play.minesuperior.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Prison",
+      "Factions"
+    ],
+    "desc": "Network con modalidades clásicas y sistemas de economía.",
+    "likes": 0
+  },
+  {
+    "id": "the-archon",
+    "name": "The Archon",
+    "ip": "play.thearchon.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Factions",
+      "Prison",
+      "SkyBlock",
+      "Survival"
+    ],
+    "desc": "Network conocida por Factions y modalidades de progresión.",
+    "likes": 0
+  },
+  {
+    "id": "catcraft",
+    "name": "CatCraft",
+    "ip": "play.catcraft.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Economía"
+    ],
+    "desc": "Survival comunitario con economía y contenido personalizado.",
+    "likes": 0
+  },
+  {
+    "id": "minemen-club",
+    "name": "Minemen Club",
+    "ip": "minemen.club",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.7.x - 1.21.x",
+    "modes": [
+      "PvP"
+    ],
+    "desc": "Servidor especializado en PvP competitivo, duelos, Practice y entrenamiento.",
+    "likes": 0
+  },
+  {
+    "id": "mox-mc",
+    "name": "Mox MC",
+    "ip": "moxmc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modos clásicos.",
+    "likes": 0
+  },
+  {
+    "id": "extremecraft",
+    "name": "ExtremeCraft",
+    "ip": "play.extremecraft.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Prison",
+      "Factions"
+    ],
+    "desc": "Network con gran variedad de modalidades.",
+    "likes": 0
+  },
+  {
+    "id": "shotbow",
+    "name": "Shotbow",
+    "ip": "shotbow.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x - 1.21.x",
+    "modes": [
+      "Minijuegos",
+      "PvP",
+      "Survival"
+    ],
+    "desc": "Network conocida por juegos como Annihilation y MineZ.",
+    "likes": 0
+  },
+  {
+    "id": "potterworldmc",
+    "name": "PotterworldMC",
+    "ip": "play.potterworldmc.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x - 1.21.x",
+    "modes": [
+      "RPG",
+      "Survival",
+      "Minijuegos"
+    ],
+    "desc": "Servidor inspirado en el universo de Harry Potter con quests, clases y roleplay.",
+    "likes": 0
+  },
+  {
+    "id": "loka",
+    "name": "Loka",
+    "ip": "play.lokamc.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "Factions",
+      "PvP",
+      "Economía"
+    ],
+    "desc": "Survival competitivo con guerras, territorios y economía.",
+    "likes": 0
+  },
+  {
+    "id": "craftersland",
+    "name": "Craftersland",
+    "ip": "play.craftersland.eu",
+    "editions": [
+      "Java"
+    ],
+    "version": "Variable",
+    "modes": [
+      "Survival",
+      "Modded",
+      "Minijuegos"
+    ],
+    "desc": "Network europea con servidores vanilla y modded.",
+    "likes": 0
+  },
+  {
+    "id": "vortex-network",
+    "name": "Vortex Network",
+    "ip": "play.vortexnetwork.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Prison",
+      "SkyBlock",
+      "Survival"
+    ],
+    "desc": "Network con fuerte enfoque en Prison y SkyBlock.",
+    "likes": 0
+  },
+  {
+    "id": "munchymc",
+    "name": "MunchyMC",
+    "ip": "munchymc.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "KitPvP",
+      "Minijuegos"
+    ],
+    "desc": "Network conocida por KitPvP, Survival y modos competitivos.",
+    "likes": 0
+  },
+  {
+    "id": "craftadia",
+    "name": "Craftadia",
+    "ip": "play.craftadia.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Economía"
+    ],
+    "desc": "Survival con economía y contenido personalizado.",
+    "likes": 0
+  },
+  {
+    "id": "skykingdoms",
+    "name": "SkyKingdoms",
+    "ip": "skykingdoms.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "SkyBlock",
+      "Survival",
+      "Economía"
+    ],
+    "desc": "Network centrada en islas, economía y progresión.",
+    "likes": 0
+  },
+  {
+    "id": "fadecloud",
+    "name": "FadeCloud",
+    "ip": "fadecloud.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Prison",
+      "SkyBlock",
+      "Survival"
+    ],
+    "desc": "Network conocida por Prison y SkyBlock con sistemas de progresión.",
+    "likes": 0
+  },
+  {
+    "id": "craftyourtown",
+    "name": "CraftYourTown",
+    "ip": "craftyourtown.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.12.x - 1.21.x",
+    "modes": [
+      "Towny",
+      "Survival",
+      "Economía"
+    ],
+    "desc": "Survival basado en Towny, ciudades, comercio y construcción comunitaria.",
+    "likes": 0
+  },
+  {
+    "id": "snapcraft",
+    "name": "Snapcraft",
+    "ip": "play.snapcraft.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "Prison",
+      "Factions"
+    ],
+    "desc": "Network con modalidades clásicas de progresión.",
+    "likes": 0
+  },
+  {
+    "id": "ecocitycraft",
+    "name": "EcoCityCraft",
+    "ip": "play.ecc.eco",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Economía",
+      "Survival",
+      "PvP"
+    ],
+    "desc": "Uno de los servidores clásicos de economía, basado en comercio y riqueza.",
+    "likes": 0
+  },
+  {
+    "id": "desteria",
+    "name": "Desteria",
+    "ip": "play.desteria.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Factions",
+      "Survival",
+      "PvP"
+    ],
+    "desc": "Servidor orientado a Factions, PvP y conquista territorial.",
+    "likes": 0
+  },
+  {
+    "id": "cosmicpvp",
+    "name": "CosmicPvP",
+    "ip": "play.cosmicpvp.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x",
+    "modes": [
+      "Factions",
+      "PvP",
+      "Economía"
+    ],
+    "desc": "Factions competitivo con economía, equipos y guerras.",
+    "likes": 0
+  },
+  {
+    "id": "lunar-network",
+    "name": "Lunar Network",
+    "ip": "lunar.gg",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "PvP",
+      "Minijuegos"
+    ],
+    "desc": "Network asociada al ecosistema Lunar, con enfoque competitivo.",
+    "likes": 0
+  },
+  {
+    "id": "vipermc",
+    "name": "ViperMC",
+    "ip": "play.vipermc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.7.x - 1.21.x",
+    "modes": [
+      "Factions",
+      "PvP"
+    ],
+    "desc": "Servidor competitivo conocido especialmente por Factions y PvP.",
+    "likes": 0
+  },
+  {
+    "id": "applemc",
+    "name": "AppleMC",
+    "ip": "play.applemc.fun",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "invadedlands",
+    "name": "InvadedLands",
+    "ip": "play.invadedlands.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.8.x - 1.21.x",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network de supervivencia y PvP con economía.",
+    "likes": 0
+  },
+  {
+    "id": "minerival",
+    "name": "MineRival",
+    "ip": "play.minerival.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "cubedcraft",
+    "name": "CubedCraft",
+    "ip": "play.cubedcraft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Servidor con modalidades de supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "hydramc",
+    "name": "HydraMC",
+    "ip": "play.hydramc.es",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network hispana con modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "soulmc",
+    "name": "SoulMC",
+    "ip": "play.soulmc.es",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "PvP",
+      "SkyBlock"
+    ],
+    "desc": "Servidor hispano orientado a supervivencia y PvP.",
+    "likes": 0
+  },
+  {
+    "id": "sgcraft",
+    "name": "SGCraft",
+    "ip": "play.sgcraft.es",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network hispana con modos clásicos.",
+    "likes": 0
+  },
+  {
+    "id": "wildwood-smp",
+    "name": "WildWood SMP",
+    "ip": "play.wildwoodsmp.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.20.x - 1.21.x",
+    "modes": [
+      "SMP",
+      "Survival"
+    ],
+    "desc": "SMP de supervivencia centrado en comunidad y exploración.",
+    "likes": 0
+  },
+  {
+    "id": "earthsmp",
+    "name": "EarthSMP",
+    "ip": "play.earthsmp.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "1.20.x - 1.21.x",
+    "modes": [
+      "SMP",
+      "Survival",
+      "Economía"
+    ],
+    "desc": "SMP basado en supervivencia, territorios y economía.",
+    "likes": 0
+  },
+  {
+    "id": "mineworld",
+    "name": "Mineworld",
+    "ip": "play.mineworld.es",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network hispana con supervivencia y modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "survivalcraft",
+    "name": "SurvivalCraft",
+    "ip": "play.survivalcraft.es",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival"
+    ],
+    "desc": "Servidor dedicado principalmente a supervivencia.",
+    "likes": 0
+  },
+  {
+    "id": "shadow-kingdom",
+    "name": "Shadow Kingdom",
+    "ip": "mc.shadowkingdom.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades de supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "blockville",
+    "name": "Blockville",
+    "ip": "play.blockville.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "Economía",
+      "Creativo"
+    ],
+    "desc": "Servidor comunitario con supervivencia y construcción.",
+    "likes": 0
+  },
+  {
+    "id": "peacefulcraft",
+    "name": "PeacefulCraft",
+    "ip": "play.peacefulcraft.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SMP"
+    ],
+    "desc": "Survival pensado para una experiencia más tranquila y comunitaria.",
+    "likes": 0
+  },
+  {
+    "id": "vultexmc",
+    "name": "VultexMC",
+    "ip": "vultexmc.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "skyblock-net",
+    "name": "Skyblock.net",
+    "ip": "skyblock.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "Variable",
+    "modes": [
+      "SkyBlock",
+      "Economía",
+      "Survival"
+    ],
+    "desc": "Uno de los servidores históricos del género SkyBlock.",
+    "likes": 0
+  },
+  {
+    "id": "primemc",
+    "name": "PrimeMC",
+    "ip": "play.primemc.org",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades de supervivencia y combate.",
+    "likes": 0
+  },
+  {
+    "id": "vulcanmc",
+    "name": "VulcanMC",
+    "ip": "play.vulcanmc.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Survival",
+      "SkyBlock",
+      "PvP"
+    ],
+    "desc": "Network con modalidades clásicas.",
+    "likes": 0
+  },
+  {
+    "id": "parkour-craft",
+    "name": "Parkour Craft",
+    "ip": "play.parkourcraft.com",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Minijuegos",
+      "Parkour"
+    ],
+    "desc": "Servidor centrado en mapas y desafíos de parkour.",
+    "likes": 0
+  },
+  {
+    "id": "hyverse",
+    "name": "Hyverse",
+    "ip": "play.hyverse.net",
+    "editions": [
+      "Java"
+    ],
+    "version": "No especificada",
+    "modes": [
+      "Minijuegos",
+      "PvP"
+    ],
+    "desc": "Network orientada a modos competitivos y minijuegos.",
+    "likes": 0
+  }
+]
