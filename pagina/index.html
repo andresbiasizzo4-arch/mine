@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MC Ingot Browser · Buscador de Servidores de Minecraft</title>
+<meta name="description" content="Encontrá tu próximo servidor de Minecraft. Más de 100 networks Java y Bedrock clasificadas por versión y modalidad: Survival, SkyBlock, Factions, PvP, Prison, SMP y más.">
+
+<!-- Open Graph (Discord, WhatsApp, Facebook...) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="MC Ingot Browser · Buscador de Servidores de Minecraft">
+<meta property="og:description" content="Más de 100 servidores de Minecraft (Java y Bedrock) filtrables por versión y modalidad. Dale like a tus favoritos.">
+<meta property="og:image" content="logo.png">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MC Ingot Browser · Buscador de Servidores de Minecraft">
+<meta name="twitter:description" content="Más de 100 servidores de Minecraft (Java y Bedrock) filtrables por versión y modalidad.">
+<meta name="twitter:image" content="logo.png">
+
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="shortcut icon" href="favicon.ico">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#filtros">Saltar a los filtros de búsqueda</a>
+
+  <!-- ENCABEZADO ESTILO CARTEL DE MADERA -->
+  <header class="header">
+    <div class="header__inner">
+      <div class="logo-sign">
+        <h1 class="logo-sign__title">
+          <img class="logo-sign__image" src="logo.png" alt="MC Ingot Browser — Server List">
+        </h1>
+        <p class="logo-sign__subtitle">Encuentra tu próxima aventura ▸ Java &amp; Bedrock</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- PANEL DE FILTROS ESTILO MESA DE CRAFTEO -->
+    <section class="panel filters" id="filtros" aria-label="Filtros de búsqueda">
+      <div class="panel__header">
+        <span class="panel__icon" aria-hidden="true">▦</span>
+        <h2>Mesa de Búsqueda</h2>
+      </div>
+
+      <div class="filters__grid">
+        <div class="field">
+          <label for="search">Nombre o IP</label>
+          <input type="text" id="search" class="slot-input" placeholder="Ej: SkyWars, play.miserver.net...">
+        </div>
+
+        <div class="field">
+          <label for="edition">Edición</label>
+          <select id="edition" class="slot-input">
+            <option value="todas">Todas</option>
+            <option value="Java">Java</option>
+            <option value="Bedrock">Bedrock</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="version">Versión</label>
+          <select id="version" class="slot-input">
+            <option value="todas">Todas</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="gamemode">Modalidad</label>
+          <select id="gamemode" class="slot-input">
+            <option value="todas">Todas</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sort">Ordenar por</label>
+          <select id="sort" class="slot-input">
+            <option value="az" selected>Nombre A-Z</option>
+            <option value="likes">Más votados</option>
+            <option value="players">Más jugadores (consultados)</option>
+          </select>
+        </div>
+
+        <div class="field field--button">
+          <button id="resetBtn" class="btn btn--stone" type="button">↺ Reiniciar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <p id="resultsCount" class="results-bar__count" role="status" aria-live="polite">Cargando servidores...</p>
+    </div>
+
+    <!-- GRID DE SERVIDORES -->
+    <section class="server-grid" id="serverGrid">
+      <!-- Las cartas de servidor se generan con script.js -->
+    </section>
+
+    <p id="emptyState" class="empty-state" hidden>
+      <span class="empty-state__icon" aria-hidden="true">✖</span>
+      Ningún servidor encontrado en el chunk actual. Prueba con otros filtros.
+    </p>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__strip" aria-hidden="true"></div>
+    <div class="footer__content">
+      <p class="footer__brand">MC INGOT BROWSER</p>
+      <p class="footer__credits">Creado por <strong>TheDriftYT</strong> &amp; <strong>MbororeCasique</strong></p>
+      <p class="footer__note">Proyecto de fans. No afiliado a Mojang Studios ni a Microsoft.</p>
+      <p class="footer__copy">© 2026 · Bloque a bloque, servidor a servidor.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
